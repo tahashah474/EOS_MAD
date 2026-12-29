@@ -1,0 +1,34 @@
+# Built application & compilation outputs
+*.apk
+*.aar
+*.aab
+*.dex
+*.class
+/build
+/app/build
+.gradle/
+
+# Local SDK & Machine Specific Configurations (NEVER push)
+local.properties
+/local.properties
+
+# Android Studio / IntelliJ IDE settings
+.idea/
+*.iml
+.navigation/
+captures/
+.externalNativeBuild
+.cxx/
+
+# Keystores & Secrets
+*.jks
+*.keystore
+google-services.json
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+
